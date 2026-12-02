@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chính sách quyền riêng tư — XAU Analyzer</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0;
+    background: #0B0F15;
+    color: #c6cdd6;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { color: #f0f3f6; font-size: 26px; margin: 0 0 4px; }
+  h2 { color: #55c8b3; font-size: 19px; margin: 32px 0 8px; }
+  p, li { color: #c6cdd6; }
+  strong { color: #f0f3f6; }
+  .updated { color: #929dab; font-size: 14px; margin: 0 0 24px; }
+  .card {
+    background: #171c22;
+    border: 1px solid #343d49;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 16px 0;
+  }
+  a { color: #55c8b3; }
+  footer { margin-top: 48px; color: #6b7683; font-size: 13px; border-top: 1px solid #343d49; padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Chính sách quyền riêng tư</h1>
+  <p class="updated">Ứng dụng: <strong>XAU Analyzer</strong> (com.xauapp.analyzer) · Cập nhật lần cuối: 02/12/2026</p>
+
+  <p>XAU Analyzer là ứng dụng phân tích dữ liệu giao dịch vàng (XAUUSD) chạy hoàn toàn trên thiết bị của bạn. Chúng tôi cam kết những điểm sau.</p>
+
+  <h2>1. Chúng tôi KHÔNG thu thập dữ liệu cá nhân</h2>
+  <p>Ứng dụng <strong>không thu thập, không lưu trữ trên máy chủ và không chia sẻ</strong> bất kỳ dữ liệu cá nhân nào: không tài khoản, không email, không số điện thoại, không định vị, không mã định danh quảng cáo, không theo dõi (analytics/tracking), không quảng cáo.</p>
+
+  <h2>2. Dữ liệu chỉ lưu trên thiết bị của bạn</h2>
+  <p>Toàn bộ dữ liệu người dùng — nhật ký giao dịch, cấu hình phương pháp, cài đặt, lịch tin kinh tế tự nhập, API key — được lưu <strong>trong cơ sở dữ liệu SQLite cục bộ trên thiết bị</strong> và không bao giờ được ứng dụng gửi đi nơi khác. Bạn có thể xóa toàn bộ bất cứ lúc nào qua <strong>Cài đặt → Xóa nhật ký + cấu hình + cài đặt</strong>.</p>
+
+  <h2>3. Kết nối mạng bên ngoài</h2>
+  <p>Ứng dụng chỉ kết nối tới các dịch vụ sau:</p>
+  <div class="card">
+    <p><strong>Twelve Data</strong> (api.twelvedata.com): tải dữ liệu nến giá XAUUSD và các mã tham chiếu (tải thủ công hoặc tự động khi mở app). Yêu cầu chỉ chứa mã chứng khoán/tiền tệ và khoảng thời gian; <strong>không chứa dữ liệu cá nhân</strong>. API key bạn nhập được gửi kèm request tới dịch vụ này.</p>
+    <p><strong>Groq</strong> (api.groq.com): nếu bạn bật tính năng AI phân tích, nội dung prompt (số liệu phân tích do engine tính: bias, confluence, kế hoạch lệnh, vài chục nến giá gần nhất) được gửi tới Groq để tạo nhận định. <strong>Không chứa dữ liệu cá nhân hay thông tin tài khoản giao dịch.</strong> API key Groq của bạn chỉ được gửi tới api.groq.com.</p>
+    <p><strong>ForexFactory lịch kinh tế</strong> (nfs.faireconomy.media): tải danh sách sự kiện kinh tế trong tuần (tên sự kiện, giờ, mức độ ảnh hưởng) để hiển thị lịch và cảnh báo trước tin mạnh. Yêu cầu <strong>không chứa bất kỳ dữ liệu nào từ thiết bị của bạn</strong>; không cần tài khoản hay API key.</p>
+    <p>Cả ba kết nối đều dùng HTTPS.</p>
+  </div>
+
+  <h2>4. Quyền trên thiết bị</h2>
+  <ul>
+    <li><strong>Thư viện ảnh</strong>: chỉ dùng để chọn ảnh chụp chart đính kèm vào nhật ký giao dịch. Ảnh được lưu cục bộ trong cơ sở dữ liệu của ứng dụng, không upload.</li>
+    <li><strong>Thông báo cục bộ</strong>: dùng cho cảnh báo giá/tín hiệu, cảnh báo "sắp có tin kinh tế mạnh" (trước 10 phút) và báo thức hẹn giờ. Thông báo được tạo ngay trên thiết bị, không qua dịch vụ push nào.</li>
+  </ul>
+
+  <h2>5. Trẻ em</h2>
+  <p>Ứng dụng không hướng đến trẻ em và không thu thập dữ liệu từ bất kỳ người dùng nào. Đây là công cụ phân tích dành cho người dùng tự chịu trách nhiệm với quyết định tài chính của mình.</p>
+
+  <h2>6. Thay đổi chính sách</h2>
+  <p>Nếu chính sách thay đổi (ví dụ khi bổ sung tính năng đồng bộ đám mây), bản cập nhật sẽ đăng tại địa chỉ này trước khi có hiệu lực.</p>
+
+  <h2>7. Liên hệ</h2>
+  <p>Mọi câu hỏi về quyền riêng tư: <a href="mailto:vovanlam89@gmail.com">vovanlam89@gmail.com</a></p>
+
+  <footer>XAU Analyzer · <a href="terms-of-use.html">Điều khoản sử dụng</a><br>
+  <span lang="en">English summary: XAU Analyzer stores all user data locally on your device and collects no personal data. API keys you enter are sent only to their providers (api.twelvedata.com, api.groq.com). Market data is fetched from api.twelvedata.com and nfs.faireconomy.media. Contact: vovanlam89@gmail.com.</span></footer>
+</main>
+</body>
+</html>
